@@ -1,8 +1,9 @@
 ---
 layout: layouts/post.njk
 title: "Tips for Vibe Coding"
-description: "This is an update-as-vibe-code-along article."
+description: "What helped me build iOS apps with Cursor, from writing the first prompt to supplying Apple’s documentation and recovering a working version in Git."
 date: 2025-07-01
+lastModified: 2026-12-04
 permalink: /tips-for-vibe-coding/index.html
 series: "Notebook archive"
 signal: "A6"
@@ -31,6 +32,6 @@ Here are my take-aways for Cursor based Vibe Coding:
 
 > Cut big tasks to smaller ones, do atomic tasks
 
-> Create a <a href="http://VibeLog.md" class="notion-link link" data-server-link="true" data-link-uri="http://VibeLog.md">VibeLog.md</a> to note your mind, track the CoT of yours
+> Create a `VibeLog.md` to note your mind, track the CoT of yours
 
 > Strongly believe AI is the best solution, think forward, trust AI to resolve issues, even when there is degradation. You can always revert with Git.

@@ -1,7 +1,8 @@
 ---
 layout: layouts/base.njk
-title: Writing
-description: All essays and notes from seanslab.
+title: "Engineering Essays and Build Notes"
+description: "Browse Sean Song’s experiments with local AI models, microphones, and embedded systems, alongside essays on the history of audio and video technology."
+lastModified: 2026-12-04
 permalink: /posts/index.html
 ---
 <header class="page-header shell">
@@ -13,7 +14,7 @@ permalink: /posts/index.html
   {% for post in collections.posts %}
     <article>
       <div class="archive-meta">
-        <time datetime="{{ post.date | isoDate }}">{{ post.date | dateDisplay }}</time>
+        {% if not post.data.publicationDateUnknown %}<time datetime="{{ post.date | isoDate }}">{{ post.date | dateDisplay }}</time>{% else %}<span>From the archive</span>{% endif %}
         <span>{{ post.data.series or "Field notes" }}</span>
       </div>
       <div>

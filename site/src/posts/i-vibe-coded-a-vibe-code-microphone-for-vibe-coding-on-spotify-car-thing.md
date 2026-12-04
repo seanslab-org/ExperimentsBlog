@@ -3,6 +3,7 @@ layout: layouts/post.njk
 title: "I Vibe-Coded a Microphone for Vibe Coding on Spotify Car Thing"
 description: "A discontinued dashboard gadget, an open-source jailbreak, and an experiment in giving old hardware a new job."
 date: 2026-04-07
+lastModified: 2026-12-04
 permalink: /posts/i-vibe-coded-a-vibe-code-microphone-for-vibe-coding-on-spotify-car-thing/index.html
 series: "Build notes"
 signal: "07"
@@ -21,7 +22,7 @@ I was doing several vibe coding projects, they are hobby toys, they also stands 
 
 Would that be nice? Later on I added the 4 buttons: left, right, del, enter.
 
-<img src="/assets/imported/i-vibe-coded-a-vibe-code-microphone-for-vibe-coding-on-spotify-car-thing-figure-01.jpg" style="color:transparent;height:auto" loading="lazy" decoding="async" data-nimg="1" width="209" height="209" alt="image" />
+<img src="/assets/imported/i-vibe-coded-a-vibe-code-microphone-for-vibe-coding-on-spotify-car-thing-figure-01.jpg" style="color:transparent;height:auto" loading="lazy" decoding="async" data-nimg="1" width="209" height="209" alt="Spotify Car Thing with its screen, side dial, and top buttons" />
 
 I tried once with OpenClaw + Claude Code on Sonnet 4.5, it failed. Or it was not successful because I didn’t spend enough time. This holiday, I have time. So I started to try.
 

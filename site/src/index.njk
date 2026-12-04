@@ -1,7 +1,8 @@
 ---
 layout: layouts/base.njk
-title: Experiments from seanslab
-description: Deep-dive essays about invisible infrastructure, engineering, and the systems beneath everyday technology.
+title: "Engineering Notes by Sean Song"
+description: "Sean Song writes about audio engineering, local AI, and the hardware he builds. Read his experiments alongside histories of FFmpeg, WebRTC, and audio codecs."
+lastModified: 2026-12-04
 permalink: /
 ---
 <section class="hero shell">
@@ -36,7 +37,7 @@ permalink: /
           <h3>{{ post.data.title }}</h3>
           <p>{{ post.data.description }}</p>
           <div class="story-footer">
-            <time datetime="{{ post.date | isoDate }}">{{ post.date | dateDisplay }}</time>
+            {% if not post.data.publicationDateUnknown %}<time datetime="{{ post.date | isoDate }}">{{ post.date | dateDisplay }}</time>{% else %}<span>From the archive</span>{% endif %}
             <span>{{ post.content | readingTime }} min →</span>
           </div>
         </a>
@@ -65,7 +66,7 @@ permalink: /
       {% if loop.index <= 5 %}
       <li>
         <a href="{{ post.url }}">
-          <time datetime="{{ post.date | isoDate }}">{{ post.date | dateDisplay }}</time>
+          {% if not post.data.publicationDateUnknown %}<time datetime="{{ post.date | isoDate }}">{{ post.date | dateDisplay }}</time>{% else %}<span>From the archive</span>{% endif %}
           <span>{{ post.data.title }}</span>
           <b aria-hidden="true">↗</b>
         </a>

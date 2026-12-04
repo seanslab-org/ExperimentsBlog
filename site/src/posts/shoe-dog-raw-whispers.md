@@ -1,8 +1,9 @@
 ---
 layout: layouts/post.njk
-title: "Shoe Dog raw whispers"
-description: "May, 2025, waiting for flying to SFO. An idea came to me, why not trying to use HiDock Whisper mode to read a book, log all my thoughts? I found one of my favorite book in the store, then I just started."
+title: "Reading Shoe Dog with HiDock Whisper Mode"
+description: "My spoken notes on Phil Knight’s Shoe Dog, followed by the prompt I used to organize them. A companion to my HiDock P1 reading experiment."
 date: 2025-06-22
+lastModified: 2026-12-04
 permalink: /shoe-dog-raw-whispers/index.html
 series: "Notebook archive"
 signal: "A4"
@@ -11,7 +12,7 @@ languageLabel: English
 ---
 **May, 2025, waiting for flying to SFO. An idea came to me, why not trying to use HiDock Whisper mode to read a book, log all my thoughts? I found one of my favorite book in the store, then I just started.**
 
-# Raw Whispers
+## Raw Whispers
 
 Whisper Notes
 
@@ -46,7 +47,7 @@ Whisper Notes
 
 Whisper Recordings
 
-# Summary
+## Summary
 
 💡
 

@@ -9,8 +9,8 @@ pageType: article
     <h1>{{ title }}</h1>
     {% if description %}<p class="post-dek">{{ description }}</p>{% endif %}
     <div class="post-meta">
-      <span>By {{ site.author }}</span>
-      <time datetime="{{ date | isoDate }}">{{ date | dateDisplay }}</time>
+      <span>By <a href="/about/" rel="author">{{ site.author }}</a></span>
+      {% if not publicationDateUnknown %}<time datetime="{{ date | isoDate }}">{{ date | dateDisplay }}</time>{% else %}<span>From the archive</span>{% endif %}
       <span>{{ content | readingTime }} min read</span>
       {% if languageLabel %}<span>{{ languageLabel }}</span>{% endif %}
     </div>

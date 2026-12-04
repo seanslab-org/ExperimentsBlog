@@ -1,8 +1,9 @@
 ---
 layout: layouts/post.njk
-title: "PPnotes"
-description: "PP = Personal & Private"
+title: "PPnotes, a Private Voice Notebook for iPhone"
+description: "I built a push-to-talk iPhone notebook with Xcode and Cursor. Here’s how I used Apple’s on-device models to turn spoken thoughts into notes."
 date: 2025-06-24
+lastModified: 2026-12-04
 permalink: /ppnotes/index.html
 series: "Notebook archive"
 signal: "A5"
@@ -13,7 +14,7 @@ PP = Personal & Private
 
 PPnotes is an iOS native voice to note application. User can quickly speak and PPnotes use Apple On Device LLM to transcribe and manage the notes. Everything on iPhone, no cloud.
 
-<img src="/assets/imported/ppnotes-figure-01.jpg" style="color:transparent;object-fit:contain;object-position:center;height:auto" loading="lazy" decoding="async" data-nimg="1" width="710" height="399" alt="image" />
+<img src="/assets/imported/ppnotes-figure-01.jpg" style="color:transparent;object-fit:contain;object-position:center;height:auto" loading="lazy" decoding="async" data-nimg="1" width="710" height="399" alt="A woman speaking into a phone held near her mouth" />
 
 PPnotes is perfect for people to have flash ideas every moment. And once noted, you can free your mind.
 
@@ -29,8 +30,8 @@ Try MCP?
 
 2025.6.28
 
-I started PPnotes today, with Xcode and Cursor. I added GitHub repository <a href="https://github.com/seanspsong/ppnotes/" id="block-220b7f1b0829808bac3dd1d77f64e0a1" class="notion-link notion-page eoi emoji" target="_blank" rel="noopener noreferrer">Embed GitHub</a> and I plan to use <a href="http://VibeLog.md" class="notion-link link" data-server-link="true" data-link-uri="http://VibeLog.md">VibeLog.md</a> to log the dev process.
+I started PPnotes today, with Xcode and Cursor. I added the [PPnotes repository](https://github.com/seanslab-org/ppnotes) and I plan to use `VibeLog.md` to log the dev process.
 
 2025.6.29
 
-After total 4-5 hours, I achieved PPnote v1.1. It is a more enjoyable session than my previous MakuakeTracker.
+After total 4-5 hours, I achieved PPnote v1.1. It is a more enjoyable session than [my previous MakuakeTracker](/started-vibe-coding/).

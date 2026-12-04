@@ -3,6 +3,7 @@ layout: layouts/post.njk
 title: "WebRTC: The Protocol That Made the Browser a Phone"
 description: "How a $68 million acquisition, a codec war, and a decade of standards work made real-time video native to the web."
 date: 2026-04-13
+lastModified: 2026-12-04
 permalink: /posts/webrtc-the-protocol-that-made-the-browser-a-phone/index.html
 series: "Invisible Infrastructure · 02"
 signal: "02"
@@ -37,7 +38,7 @@ GIPS attacked each of these problems with custom signal processing. They built t
 
 But the codecs were only part of what made GIPS special. They also built what audio engineers call the **"media engine"** — the full stack of acoustic echo cancellation, noise suppression, automatic gain control, and jitter buffering that sits between the raw microphone input and the encoded bitstream. This is the work that separates a "hello, can you hear me?" experience from a "we need to restart the call" experience. It's deeply unglamorous signal processing — the kind of work where you're debugging filter coefficients at 3 AM because the echo canceller is ringing on a specific model of Dell laptop — and GIPS was the best in the world at it.
 
-Their client list proved it: Yahoo!, AOL, WebEx (later Cisco), and — critically — **Google Talk**. Skype had its own engine (via SILK and later Opus), but GIPS powered much of the rest of the VoIP industry. Their audio processing stack was so good that companies paid substantial licensing fees rather than attempt to build their own — and the companies that tried to build their own usually ended up licensing GIPS anyway.
+Their client list proved it: Yahoo!, AOL, WebEx (later Cisco), and — critically — **Google Talk**. Skype had its own engine (via SILK and later [Opus](/posts/audio-codecs-fifty-years-of-cutting-sound-into-numbers/)), but GIPS powered much of the rest of the VoIP industry. Their audio processing stack was so good that companies paid substantial licensing fees rather than attempt to build their own — and the companies that tried to build their own usually ended up licensing GIPS anyway.
 
 In **May 2010**, Google made the move. They offered **$68.2 million in cash** to acquire GIPS. The deal closed in January 2011.
 

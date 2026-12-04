@@ -33,9 +33,13 @@ export default function (eleventyConfig) {
     markdownIt({ html: true, linkify: true, typographer: true })
   );
 
+  eleventyConfig.addFilter("latestUpdate", (posts) =>
+    new Date(Math.max(...posts.map(post => new Date(post.data.lastModified || post.date).getTime()))).toISOString()
+  );
   eleventyConfig.addFilter("dateDisplay", (value) =>
     dateFormatter.format(new Date(value))
   );
+  eleventyConfig.addFilter("isoTimestamp", value => new Date(value).toISOString());
   eleventyConfig.addFilter("isoDate", (value) =>
     new Date(value).toISOString().slice(0, 10)
   );

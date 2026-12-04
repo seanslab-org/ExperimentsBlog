@@ -5,10 +5,10 @@ eleventyExcludeFromCollections: true
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   {% for item in collections.all %}
-    {% if item.url and not item.data.excludeFromSitemap %}
+    {% if item.url and not item.data.excludeFromSitemap and not item.data.draft %}
     <url>
       <loc>{{ item.url | absoluteUrl(site.url) }}</loc>
-      {% if item.date %}<lastmod>{{ item.date | isoDate }}</lastmod>{% endif %}
+      {% if item.data.lastModified %}<lastmod>{{ item.data.lastModified | isoDate }}</lastmod>{% endif %}
     </url>
     {% endif %}
   {% endfor %}

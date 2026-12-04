@@ -1,8 +1,10 @@
 ---
 layout: layouts/post.njk
 title: "reMarkable Paper Pro Move"
-description: "Thanks to the community for RPPM reviews, I made a quick decision and I'm lucky to have my RPPM 1 day before my Tokyo trip.I quickly set it up, and upload a couple ebooks (both PDFs and ePubs) and then get on the plane."
+description: "I took the reMarkable Paper Pro Move to Tokyo. My notes cover writing in meetings, marking up ebooks, and how much battery I used in two hours of reading on the plane."
+publicationDateUnknown: true
 date: 2026-01-01
+lastModified: 2026-12-04
 permalink: /remarkable-paper-pro-move/index.html
 series: "Notebook archive"
 signal: "A7"

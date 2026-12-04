@@ -3,6 +3,7 @@ layout: layouts/post.njk
 title: "Vibe Coding for Embedded Systems"
 description: "What changes when AI-assisted coding leaves the browser and meets registers, timing, memory limits, and real hardware."
 date: 2026-02-24
+lastModified: 2026-12-04
 permalink: /posts/vibe-coding-for-embedded-systems/index.html
 series: "Engineering practice"
 signal: "08"
@@ -61,7 +62,7 @@ Other tips I found helpful (with the support of the above engineering guide, sin
 
     
 
-    <img src="/assets/imported/vibe-coding-for-embedded-systems-figure-01.png" style="color:transparent;object-fit:contain;object-position:center;height:auto" loading="lazy" decoding="async" data-nimg="1" width="681" height="909" alt="image" />
+    <img src="/assets/imported/vibe-coding-for-embedded-systems-figure-01.png" style="color:transparent;object-fit:contain;object-position:center;height:auto" loading="lazy" decoding="async" data-nimg="1" width="681" height="909" alt="Three devices on a work mat below a laptop, including two with screens" />
 
     
 

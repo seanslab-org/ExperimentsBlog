@@ -3,6 +3,7 @@ layout: layouts/post.njk
 title: "ArrowMic and the Microphone You Can Aim"
 description: "Two laptops, an iPhone laid flat, and the bench tests that turned spatial audio into a desk microphone."
 date: 2026-12-04
+lastModified: 2026-12-04
 permalink: /posts/arrowmic-the-microphone-you-can-aim/index.html
 series: "Build notes"
 cover: "/assets/arrowmic/two-laptops.jpg"
@@ -15,6 +16,8 @@ On the left side of the table, a laptop played someone talking. On the right, an
 In **One person** mode, the arrow pointed toward the voice and the music fell back. In **Two people** mode, the music came back. Same phone, same spot on the table. The second pattern was doing exactly what it would do if two people were sitting across from each other. It was listening at both ends of the same line.
 
 The [47-second demo](https://github.com/locus-at-ownlocus-com/ArrowMic#hear-it-sound-on) starts with the filming camera’s sound, then plays ArrowMic recordings made in the same setup just after filming. Turn the sound on. The change in what you can hear matters more than what the arrow looks like.
+
+I’d already turned [a Spotify Car Thing into a push-to-talk microphone](/posts/i-vibe-coded-a-vibe-code-microphone-for-vibe-coding-on-spotify-car-thing/). With ArrowMic, the control I wanted was direction.
 
 ## The four channels Apple gives you
 

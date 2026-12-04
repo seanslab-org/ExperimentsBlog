@@ -3,6 +3,7 @@ layout: layouts/post.njk
 title: "I Gave Qwen4 35B, Grok, and Astra One Day of Sunlight"
 description: "The same Solar Atlas brief went to Qwen4 on my Spark, Grok in Cursor, and Astra in Codex. Each built a working app. The local one is the reason I ran the experiment."
 date: 2026-12-04
+lastModified: 2026-12-04
 permalink: /posts/solar-atlas-qwen4-grok-astra/index.html
 series: "Build notes"
 cover: "/assets/solar-atlas/earth-terminator.jpg"
@@ -22,7 +23,7 @@ I gave the brief to three agents. Astra made the best app. After trying all thre
 
 The app takes a country and a date, then plays a day of sunlight in about a minute. You can pause and drag through the day. The map has to calculate where daylight falls as the clock advances. Cities get pins as they reach sunrise or sunset, and when the clock hits 24:00 you get a chart of their day lengths. All the city times use the capital’s time zone so they can be compared on the same clock.
 
-I wanted the apps to recreate the behavior of the film in code. The brief gave them reference imagery and a few numbers they could check. In the China film for June 21, 2026, Fuyuan’s sunrise was at 02:58, Beijing’s at 04:46, and Wuqia’s sunset at 22:37, all on Beijing time. The check allowed five minutes of difference from those reference times. I also asked for Japan, the United States, Chile, and Norway. Northern Norway in June is a good test. If the sun stays up through midnight, the app has to handle a day with no sunset.
+I wanted the apps to recreate the behavior of the film in code. The brief gave them reference imagery and a few numbers they could check. In the China film for June 21, 2026, Fuyuan’s sunrise was at 02:58, Beijing’s at 04:46, and Wuqia’s sunset at 22:37, all on Beijing time. The check allowed five minutes of difference from those reference times. That gave me a [repeatable test for a model whose answers can vary](/software-engineering-from-bit-exact-to-llm-probability/). I also asked for Japan, the United States, Chile, and Norway. Northern Norway in June is a good test. If the sun stays up through midnight, the app has to handle a day with no sunset.
 
 ## How I timed the builds
 

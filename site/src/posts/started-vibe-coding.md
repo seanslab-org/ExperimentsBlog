@@ -1,8 +1,9 @@
 ---
 layout: layouts/post.njk
-title: "Started Vibe Coding "
-description: "Yes, I heard “Vibe Coding” months ago, but never get a chance, actually motivation, to try. "
+title: "My First Cursor Project, a Makuake Campaign Tracker"
+description: "I wanted to track our Japanese crowdfunding campaign from my phone. Here’s my first prompt, what Cursor built in Xcode, and what I had to fix."
 date: 2025-06-22
+lastModified: 2026-12-04
 permalink: /started-vibe-coding/index.html
 series: "Notebook archive"
 signal: "A3"
@@ -37,7 +38,7 @@ Yeah, why not, I’ve been building all along, welcome on board.
 
 After 4.5 hours, I got this:
 
-<img src="/assets/imported/started-vibe-coding-figure-01.png" style="color:transparent;object-fit:contain;object-position:center;height:auto" loading="lazy" decoding="async" data-nimg="1" width="709" height="1536" alt="image" />
+<img src="/assets/imported/started-vibe-coding-figure-01.png" style="color:transparent;object-fit:contain;object-position:center;height:auto" loading="lazy" decoding="async" data-nimg="1" width="709" height="1536" alt="Makuake Analytics on iPhone showing campaign totals" />
 
 And Cursor evened helped me to manage Git, retrieve lost files and guide to set up TestFlight.
 
@@ -54,11 +55,8 @@ With just 5 hrs experience, here are my take-aways for Cursor based Vibe Coding:
 
 This experiment has just started…
 
-Update Jun 28, 2925
+Update Jun 28, 2025
 
 In just a week, with my spare time (very spare time, usually 10pm - 12pm), I finished this app. I can take a project name or URL, parse project details, get comments statistics and translate all comments to English. I used iOS 26 on device LLM for comments summary and semantics analysis.
 
 It was a fun experience. Move on…
-
-
-Template

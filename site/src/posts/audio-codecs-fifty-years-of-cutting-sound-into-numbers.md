@@ -3,6 +3,7 @@ layout: layouts/post.njk
 title: "Audio Codecs: Fifty Years of Cutting Sound Into Numbers"
 description: "How a Bell Labs idea, one obsessive listening test, and a royalty-free upstart quietly ended a fifty-year codec war."
 date: 2026-06-06
+lastModified: 2026-12-04
 permalink: /posts/audio-codecs-fifty-years-of-cutting-sound-into-numbers/index.html
 series: "Invisible Infrastructure · 04"
 signal: "04"
@@ -211,7 +212,7 @@ LAME's name is a recursive joke: **LAME Ain't an MP3 Encoder.** That wasn't just
 
 > The LAME team **only ever published source code, never compiled binaries.** The legal argument: "This is merely an educational description of *how one might write* an MP3 encoder, not the encoder itself. Once you take the source and compile it yourself, the patent-infringement liability transfers to you."
 
-This is the same **engineering version of a legal loophole** that FFmpeg's Bellard used early on, publishing codecs under a pseudonym (Gérard Lantau) — technically doing the whole job, legally appearing to do nothing.
+This is the same **engineering version of a legal loophole** that [FFmpeg’s Bellard used early on](/posts/ffmpeg-the-code-that-runs-every-video-on-earth/), publishing codecs under a pseudonym (Gérard Lantau) — technically doing the whole job, legally appearing to do nothing.
 
 The irony: after 2003, LAME's actual encoding quality **surpassed Fraunhofer's own official encoder** — the open-source community iterated far faster than the institute.
 
@@ -402,7 +403,7 @@ Opus's capabilities read like the sum of all its ancestors: **6 kbps to 510 kbps
 
 What followed was a one-sided story: **Opus won everywhere it could enter.**
 
-- **WebRTC mandates Opus** → Zoom, Google Meet, Microsoft Teams, Discord, WhatsApp, Slack, Twitch, YouTube Live all default to Opus.
+- **[WebRTC](/posts/webrtc-the-protocol-that-made-the-browser-a-phone/) mandates Opus** → Zoom, Google Meet, Microsoft Teams, Discord, WhatsApp, Slack, Twitch, YouTube Live all default to Opus.
 - **YouTube** switched its default audio-track codec to Opus.
 - **Spotify, SoundCloud, Wikipedia** moved to Opus.
 - **Telegram, Signal** carry voice messages with Opus.
