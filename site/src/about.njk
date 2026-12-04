@@ -1,7 +1,7 @@
 ---
 layout: layouts/base.njk
 title: About Sean
-description: Sean Song is an engineer, product builder, and writer exploring invisible infrastructure.
+description: Sean Song is an engineer and entrepreneur building Sugr, HiDock, and Locus. He previously worked as an engineer at Zoran and Microsoft.
 permalink: /about/index.html
 ---
 <article class="about shell">
@@ -10,6 +10,20 @@ permalink: /about/index.html
     <h1>Built by curiosity.<br>Kept honest by engineering.</h1>
   </header>
   <div class="about-grid">
+    <section class="about-copy" aria-labelledby="about-sean-title">
+      <div class="about-copy-heading">
+        <p class="eyebrow">About Sean</p>
+        <h2 id="about-sean-title">Engineer and<br>entrepreneur.</h2>
+      </div>
+      <div class="prose about-copy-body">
+        <p class="lead">I’m Sean Song, an engineer and entrepreneur building three brands.</p>
+        <p><a href="https://www.sugrsugr.com/?lang=en">Sugr</a> builds audio AI solutions for businesses. <a href="https://www.hidock.com/">HiDock</a> makes productivity hardware for consumers. <a href="https://www.ownlocus.com/">Locus</a> is an AI note-taker that runs without the cloud.</p>
+        <p>I previously worked as an engineer at Zoran (ZRAN) and Microsoft (MSFT). I like swimming, soccer, and books.</p>
+        <p>seanslab is where I follow technical constraints into history, business, culture, and human behavior. The pieces are long because the interesting part is usually one layer deeper than the obvious answer.</p>
+        <p>If something here starts a useful argument, write to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+      </div>
+    </section>
+
     <figure class="about-mark">
       <img src="/assets/mark-starchart.svg?v={{ assetVersion }}" alt="Animated diagram showing the Seanslab elephant icon emerging from the Elephantulus asterism">
       <figcaption>
@@ -138,17 +152,5 @@ permalink: /about/index.html
       </dl>
     </section>
 
-    <section class="about-copy" aria-labelledby="about-sean-title">
-      <div class="about-copy-heading">
-        <p class="eyebrow">About Sean</p>
-        <h2 id="about-sean-title">Engineer, builder,<br>student of systems.</h2>
-      </div>
-      <div class="prose about-copy-body">
-        <p class="lead">I’m Sean Song—an engineer, product builder, and lifelong student of the systems hiding underneath everyday tools.</p>
-        <p>I started close to the metal: codecs, embedded systems, and the kind of work where a single wrong bit can ruin the whole result. Today I build products with AI and write about the strange continuity between those worlds.</p>
-        <p>seanslab is where I follow technical constraints into history, business, culture, and human behavior. The pieces are long because the interesting part is usually one layer deeper than the obvious answer.</p>
-        <p>If something here starts a useful argument, write to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
-      </div>
-    </section>
   </div>
 </article>

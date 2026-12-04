@@ -802,9 +802,6 @@ nav a:hover, nav a[aria-current="page"] { color: var(--ink); }
   grid-column: 1 / -1;
   gap: 7vw;
   width: auto;
-  margin: 16px 0 0;
-  padding-top: 84px;
-  border-top: 1px solid var(--ink);
 }
 
 .about-copy-heading h2 { font-size: clamp(36px, 4vw, 54px); }
@@ -889,7 +886,7 @@ nav a:hover, nav a[aria-current="page"] { color: var(--ink); }
   .mapping-visual { min-height: 170px; }
   .mapping-visual svg { height: 170px; }
   .elephantulus-catalog { grid-template-columns: 1fr; gap: 42px; padding: 48px; }
-  .about-copy { grid-column: 1; padding-top: 64px; }
+  .about-copy { grid-column: 1; }
   .about-mark img { width: 100%; }
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
   .footer-meta { grid-column: 1 / -1; justify-self: start; text-align: left; }
@@ -916,7 +913,6 @@ nav a:hover, nav a[aria-current="page"] { color: var(--ink); }
   .mapping-visual svg { height: 190px; }
   .elephantulus-catalog { padding: 34px 24px; }
   .star-key { grid-template-columns: 1fr; }
-  .about-copy { margin-top: 0; padding-top: 58px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
