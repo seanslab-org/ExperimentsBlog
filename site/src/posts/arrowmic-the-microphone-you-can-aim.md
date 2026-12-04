@@ -6,7 +6,7 @@ date: 2026-12-04
 permalink: /posts/arrowmic-the-microphone-you-can-aim/index.html
 series: "Build notes"
 cover: "/assets/arrowmic/two-laptops.jpg"
-featured: false
+featured: true
 languageLabel: English
 ---
 
