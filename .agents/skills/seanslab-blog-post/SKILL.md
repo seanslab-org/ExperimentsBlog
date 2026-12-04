@@ -9,7 +9,7 @@ Work in `seanslab-org/ExperimentsBlog`. Match the site's editorial voice and sta
 
 ## Match the requested stage
 
-- **Draft or review.** Research, write, edit, or review to the requested depth. Keep unpublished drafts outside the site's rendered source tree. Deliver the draft or review without pushing it publicly.
+- **Draft or review.** Research, write, edit, or review to the requested depth. Keep unpublished text and images outside the site’s build inputs. Deliver the draft or review without pushing it publicly.
 - **Publish or update.** Prepare and review the final article and its images, integrate it into the site, then publish and verify when the user asks for the change on the live site. Honor any explicit review hold.
 - **Start here.** Feature a post when requested. For an existing post, a placement-only request calls for a frontmatter edit and homepage verification. For a new post, use ordinary archive and homepage listing unless the brief calls for featured placement.
 
