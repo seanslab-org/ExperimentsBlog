@@ -1,6 +1,6 @@
 ---
 layout: layouts/post.njk
-title: "I Gave Three Coding Agents One Day of Sunlight"
+title: "I Gave Qwen4 35B, Grok, and Astra One Day of Sunlight"
 description: "The same Solar Atlas brief went to Qwen4 on my Spark, Grok in Cursor, and Astra in Codex. Each built a working app. The local one is the reason I ran the experiment."
 date: 2026-12-04
 permalink: /posts/solar-atlas-qwen4-grok-astra/index.html
@@ -10,7 +10,7 @@ featured: false
 languageLabel: English
 ---
 
-I saw a video on X that follows a day of sunlight across China. The clock starts at midnight. Just before three in the morning, daylight starts to reach the far east. Hours later, the last light is still out west. The whole country is on one clock, so you can see just how far the edge of daylight moves across the map. At the end, the film shows how much daylight each city got. [The reference film](https://x.com/szygls/status/2128403115670213040)
+I saw [a video on X that follows a day of sunlight across China](https://x.com/szygls/status/2128403115670213040). The clock starts at midnight. Just before three in the morning, daylight starts to reach the far east. Hours later, the last light is still out west. The whole country is on one clock, so you can see just how far the edge of daylight moves across the map. At the end, the film shows how much daylight each city got.
 
 The same day, [Qwen4-35B-A3B came out](https://github.com/QwenLM/Qwen4). I’m building Locus around local models, and I wanted to see what this one could do on my Spark. The video gave me a good task. Give a coding agent the reference, ask it to turn the idea into an app, and see if I can type another country and watch the same thing happen there.
 
