@@ -2,12 +2,12 @@ window.I18N=window.I18N||{};
 window.I18N.nl={
  "ui": {
   "title": "Rossoneri-legendes · seanslab",
-  "description": "27 legendes van AC Milan als originele rood-zwarte portretten: hun jaren bij Milan, prijzen, onderscheidingen en videohoogtepunten.",
-  "cta": "27 legendes ↓",
+  "description": "29 legendes van AC Milan als originele rood-zwarte portretten: hun jaren bij Milan, prijzen, onderscheidingen en videohoogtepunten.",
+  "cta": "29 legendes ↓",
   "anthem": "Officieel clublied",
   "eyebrow": "AC MILAN · 1899–NU",
-  "h1": "Zevenentwintig<br>in <span>rood</span> en zwart.",
-  "lede": "Drieëntwintig spelers en vier trainers die de succesvolste Italiaanse club van Europa hebben gebouwd. Klik op een portret voor zijn jaren bij Milan, zijn prijzen en videohoogtepunten.",
+  "h1": "Negenentwintig<br>in <span>rood</span> en zwart.",
+  "lede": "Vijfentwintig spelers en vier trainers die de succesvolste Italiaanse club van Europa hebben gebouwd. Klik op een portret voor zijn jaren bij Milan, zijn prijzen en videohoogtepunten.",
   "fAll": "Alle spelers",
   "f80": "Jaren 80–90",
   "f00": "Jaren 2000",
@@ -327,6 +327,8 @@ window.I18N.nl={
    "honours": [],
    "awards": ["Landskampioen van Portugal met Sporting CP (2021, 2024)","Maakte een eind aan 19 jaar wachten op de landstitel voor Sporting"],
    "videos": ["Amorim bij Milan","Tactiek"]
-  }
+  },
+  "costacurta": {"name": "Alessandro “Billy” Costacurta", "role": "Centrale verdediger", "nat": "Italië", "period": "1987–2007", "bio": "Billy vormde met Baresi het hart van de verdediging en scoorde op zijn 41e in zijn laatste wedstrijd voor Milan.", "facts": [["Jaren", "1987–2007"], ["Wedstrijden", "663"], ["Rugnummer", "5"]], "honours": [["7", "Serie A"], ["5", "Europacup I / Champions League"], ["1", "Coppa Italia"]], "awards": ["Wedstrijden · 663"], "videos": ["Carrièrehoogtepunten", "Beste verdedigende acties"]},
+  "cafu": {"name": "Cafu", "role": "Rechtsback", "nat": "Brazilië", "period": "2003–2008", "bio": "De Braziliaanse aanvoerder kwam in 2003, stoomde op langs de rechterflank en won in 2007 de Champions League.", "facts": [["Jaren", "2003–2008"], ["Wedstrijden", "166"], ["Rugnummer", "2"]], "honours": [["1", "Champions League (2007)"], ["1", "Serie A (2004)"], ["1", "WK voor clubs (2007)"], ["2", "UEFA Super Cup"]], "awards": ["Wereldkampioen 2002"], "videos": ["Carrièrehoogtepunten", "Beste verdedigende acties"]}
  }
 };

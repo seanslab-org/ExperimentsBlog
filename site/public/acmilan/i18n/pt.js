@@ -2,12 +2,12 @@ window.I18N=window.I18N||{};
 window.I18N.pt={
  "ui": {
   "title": "Lendas rossoneri · seanslab",
-  "description": "27 lendas do AC Milan em retratos originais em vermelho e preto: seus anos no Milan, títulos, prêmios e vídeos dos melhores momentos.",
-  "cta": "27 lendas ↓",
+  "description": "29 lendas do AC Milan em retratos originais em vermelho e preto: seus anos no Milan, títulos, prêmios e vídeos dos melhores momentos.",
+  "cta": "29 lendas ↓",
   "anthem": "Hino oficial",
   "eyebrow": "AC MILAN · 1899–HOJE",
-  "h1": "Vinte e sete<br>em <span>vermelho</span> e preto.",
-  "lede": "Vinte e três jogadores e quatro treinadores que construíram o clube italiano mais vitorioso da Europa. Clique num retrato para ver seus anos no Milan, seus títulos e os melhores momentos em vídeo.",
+  "h1": "Vinte e nove<br>em <span>vermelho</span> e preto.",
+  "lede": "Vinte e cinco jogadores e quatro treinadores que construíram o clube italiano mais vitorioso da Europa. Clique num retrato para ver seus anos no Milan, seus títulos e os melhores momentos em vídeo.",
   "fAll": "Todos os jogadores",
   "f80": "Anos 80–90",
   "f00": "Anos 2000",
@@ -327,6 +327,8 @@ window.I18N.pt={
    "honours": [],
    "awards": ["Campeão português com o Sporting CP (2021, 2024)", "Acabou com 19 anos de espera do Sporting pelo título nacional"],
    "videos": ["Amorim no Milan", "Tática"]
-  }
+  },
+  "costacurta": {"name": "Alessandro “Billy” Costacurta", "role": "Zagueiro", "nat": "Itália", "period": "1987–2007", "bio": "Billy formou dupla com Baresi e marcou na despedida do Milan, aos 41 anos.", "facts": [["Anos", "1987–2007"], ["Jogos", "663"], ["Camisa", "5"]], "honours": [["7", "Serie A"], ["5", "Copa dos Campeões / Liga dos Campeões"], ["1", "Copa da Itália"]], "awards": ["Jogos · 663"], "videos": ["Melhores momentos da carreira", "Melhores desarmes"]},
+  "cafu": {"name": "Cafu", "role": "Lateral-direito", "nat": "Brasil", "period": "2003–2008", "bio": "O capitão brasileiro chegou em 2003, avançou pela direita e conquistou a Liga dos Campeões em 2007.", "facts": [["Anos", "2003–2008"], ["Jogos", "166"], ["Camisa", "2"]], "honours": [["1", "Liga dos Campeões (2007)"], ["1", "Serie A (2004)"], ["1", "Mundial de Clubes (2007)"], ["2", "Supercopa da UEFA"]], "awards": ["Campeão do mundo em 2002"], "videos": ["Melhores momentos da carreira", "Melhores desarmes"]}
  }
 };

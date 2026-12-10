@@ -2,12 +2,12 @@ window.I18N=window.I18N||{};
 window.I18N.es={
  "ui": {
   "title": "Leyendas rossoneri · seanslab",
-  "description": "27 leyendas del AC Milan en retratos originales en rojo y negro: sus años en el Milan, títulos, premios y vídeos destacados.",
-  "cta": "27 leyendas ↓",
+  "description": "29 leyendas del AC Milan en retratos originales en rojo y negro: sus años en el Milan, títulos, premios y vídeos destacados.",
+  "cta": "29 leyendas ↓",
   "anthem": "Himno oficial",
   "eyebrow": "AC MILAN · 1899–HOY",
-  "h1": "Veintisiete<br>en <span>rojo</span> y negro.",
-  "lede": "Veintitrés jugadores y cuatro entrenadores que construyeron el club italiano más laureado de Europa. Haz clic en un retrato para ver sus años en el Milan, sus títulos y vídeos destacados.",
+  "h1": "Veintinueve<br>en <span>rojo</span> y negro.",
+  "lede": "Veinticinco jugadores y cuatro entrenadores que construyeron el club italiano más laureado de Europa. Haz clic en un retrato para ver sus años en el Milan, sus títulos y vídeos destacados.",
   "fAll": "Todos los jugadores",
   "f80": "Años 80–90",
   "f00": "Años 2000",
@@ -327,6 +327,8 @@ window.I18N.es={
    "honours": [],
    "awards": ["Campeón de Portugal con el Sporting CP (2021, 2024)", "Puso fin a 19 años de espera del Sporting por el título de liga"],
    "videos": ["Amorim en el Milan", "Táctica"]
-  }
+  },
+  "costacurta": {"name": "Alessandro “Billy” Costacurta", "role": "Defensa central", "nat": "Italia", "period": "1987–2007", "bio": "«Billy» formó pareja con Baresi y marcó en su último partido con el Milan a los 41 años.", "facts": [["Años", "1987–2007"], ["Partidos", "663"], ["Dorsal", "5"]], "honours": [["7", "Serie A"], ["5", "Copa de Europa / Champions League"], ["1", "Copa de Italia"]], "awards": ["Partidos · 663"], "videos": ["Lo mejor de su carrera", "Sus mejores acciones defensivas"]},
+  "cafu": {"name": "Cafu", "role": "Lateral derecho", "nat": "Brasil", "period": "2003–2008", "bio": "El capitán brasileño llegó en 2003, recorrió la banda derecha y ganó la Champions en 2007.", "facts": [["Años", "2003–2008"], ["Partidos", "166"], ["Dorsal", "2"]], "honours": [["1", "Champions League (2007)"], ["1", "Serie A (2004)"], ["1", "Mundial de Clubes (2007)"], ["2", "Supercopa de Europa"]], "awards": ["Campeón del mundo 2002"], "videos": ["Lo mejor de su carrera", "Sus mejores acciones defensivas"]}
  }
 };

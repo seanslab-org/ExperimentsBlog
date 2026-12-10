@@ -2,12 +2,12 @@ window.I18N=window.I18N||{};
 window.I18N.en={
  "ui": {
   "title": "Rossoneri Legends · seanslab",
-  "description": "27 AC Milan legends as original red-and-black portraits: their years at Milan, honours, awards and video highlights.",
-  "cta": "27 Legends ↓",
+  "description": "29 AC Milan legends as original red-and-black portraits: their years at Milan, honours, awards and video highlights.",
+  "cta": "29 Legends ↓",
   "anthem": "Official anthem",
   "eyebrow": "AC MILAN · 1899–TODAY",
-  "h1": "Twenty-seven<br>in <span>red</span> &amp; black.",
-  "lede": "Twenty-three players and four coaches who built Europe's most decorated Italian club. Click a portrait for his years at Milan, his honours and video highlights.",
+  "h1": "Twenty-nine<br>in <span>red</span> &amp; black.",
+  "lede": "Twenty-five players and four coaches who built Europe's most decorated Italian club. Click a portrait for his years at Milan, his honours and video highlights.",
   "fAll": "All players",
   "f80": "1980s–90s",
   "f00": "2000s",
@@ -1246,6 +1246,8 @@ window.I18N.en={
     "Amorim at Milan",
     "Tactics"
    ]
-  }
+  },
+  "costacurta": {"name": "Alessandro “Billy” Costacurta", "role": "Centre-back", "nat": "Italy", "period": "1987–2007", "bio": "“Billy” read the game alongside Baresi and scored in his final Milan appearance at 41.", "facts": [["Years", "1987–2007"], ["Apps", "663"], ["Shirt", "5"]], "honours": [["7", "Serie A"], ["5", "European Cup / Champions League"], ["1", "Coppa Italia"]], "awards": ["Apps · 663"], "videos": ["Career highlights", "Best defending"]},
+  "cafu": {"name": "Cafu", "role": "Right-back", "nat": "Brazil", "period": "2003–2008", "bio": "Brazil’s captain brought his overlapping runs to Milan in 2003 and won the Champions League in 2007.", "facts": [["Years", "2003–2008"], ["Apps", "166"], ["Shirt", "2"]], "honours": [["1", "Champions League (2007)"], ["1", "Serie A (2004)"], ["1", "Club World Cup (2007)"], ["2", "UEFA Super Cup"]], "awards": ["World Cup winner 2002"], "videos": ["Career highlights", "Best defending"]}
  }
 };
