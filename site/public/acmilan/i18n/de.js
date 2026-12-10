@@ -2,12 +2,12 @@ window.I18N=window.I18N||{};
 window.I18N.de={
  "ui": {
   "title": "Rossoneri-Legenden · seanslab",
-  "description": "29 Legenden des AC Mailand als originale rot-schwarze Porträts: ihre Jahre bei Milan, Titel, Auszeichnungen und Video-Highlights.",
-  "cta": "29 Legenden ↓",
+  "description": "28 Legenden des AC Mailand als originale rot-schwarze Porträts: ihre Jahre bei Milan, Titel, Auszeichnungen und Video-Highlights.",
+  "cta": "28 Legenden ↓",
   "anthem": "Offizielle Hymne",
   "eyebrow": "AC MILAN · 1899–HEUTE",
-  "h1": "Neunundzwanzig<br>in <span>Rot</span> und Schwarz.",
-  "lede": "Fünfundzwanzig Spieler und vier Trainer, die Europas erfolgreichsten italienischen Klub geprägt haben. Klicke auf ein Porträt für seine Jahre bei Milan, seine Titel und Video-Highlights.",
+  "h1": "Achtundzwanzig<br>in <span>Rot</span> und Schwarz.",
+  "lede": "Fünfundzwanzig Spieler und drei Trainer, die Europas erfolgreichsten italienischen Klub geprägt haben. Klicke auf ein Porträt für seine Jahre bei Milan, seine Titel und Video-Highlights.",
   "fAll": "Alle Spieler",
   "f80": "1980er–90er",
   "f00": "2000er",
@@ -316,17 +316,6 @@ window.I18N.de={
    "honours": [["2","Champions League (2003, 2007)"],["1","Serie A (2004)"],["1","Coppa Italia (2003)"],["1","Klub-WM (2007)"],["2","UEFA-Supercup"]],
    "awards": ["Gewann als Milan-Spieler zweimal den Europapokal der Landesmeister (1989, 1990)","Rekordsieger der Champions League als Trainer"],
    "videos": ["Ancelottis Milan","Finale 2007"]
-  },
-  "amorim": {
-   "name": "Rúben Amorim",
-   "role": "Trainer",
-   "nat": "Portugal",
-   "period": "2026–",
-   "bio": "Im Juni 2026 geholt, um das nächste Kapitel der Rossoneri zu schreiben; bekannt für seine Dreierkette.",
-   "facts": [["Seit","Juni 2026"],["Vorher","Man United"],["System","3-4-3"]],
-   "honours": [],
-   "awards": ["Portugiesischer Meister mit Sporting CP (2021, 2024)","Beendete Sportings 19-jährige Wartezeit auf den Meistertitel"],
-   "videos": ["Amorim bei Milan","Taktik"]
   },
   "costacurta": {"name": "Alessandro “Billy” Costacurta", "role": "Innenverteidiger", "nat": "Italien", "period": "1987–2007", "bio": "„Billy“ verteidigte an der Seite von Baresi und traf mit 41 Jahren in seinem letzten Spiel für Milan.", "facts": [["Jahre", "1987–2007"], ["Spiele", "663"], ["Trikot", "5"]], "honours": [["7", "Serie A"], ["5", "Europapokal der Landesmeister / Champions League"], ["1", "Coppa Italia"]], "awards": ["Spiele · 663"], "videos": ["Karriere-Highlights", "Beste Abwehraktionen"]},
   "cafu": {"name": "Cafu", "role": "Rechtsverteidiger", "nat": "Brasilien", "period": "2003–2008", "bio": "Brasiliens Kapitän kam 2003, schaltete sich rechts immer wieder in den Angriff ein und gewann 2007 die Champions League.", "facts": [["Jahre", "2003–2008"], ["Spiele", "166"], ["Trikot", "2"]], "honours": [["1", "Champions League (2007)"], ["1", "Serie A (2004)"], ["1", "Klub-WM (2007)"], ["2", "UEFA-Supercup"]], "awards": ["Weltmeister 2002"], "videos": ["Karriere-Highlights", "Beste Abwehraktionen"]}

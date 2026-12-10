@@ -2,12 +2,12 @@ window.I18N=window.I18N||{};
 window.I18N.it={
  "ui": {
   "title": "Leggende rossonere · seanslab",
-  "description": "29 leggende del Milan in ritratti originali rossoneri: gli anni al Milan, i trofei, i riconoscimenti e i video migliori.",
-  "cta": "29 leggende ↓",
+  "description": "28 leggende del Milan in ritratti originali rossoneri: gli anni al Milan, i trofei, i riconoscimenti e i video migliori.",
+  "cta": "28 leggende ↓",
   "anthem": "Inno ufficiale",
   "eyebrow": "AC MILAN · 1899–OGGI",
-  "h1": "Ventinove<br>in <span>rosso</span>nero.",
-  "lede": "Venticinque giocatori e quattro allenatori che hanno costruito il club italiano più titolato d'Europa. Clicca su un ritratto per scoprire i suoi anni al Milan, i trofei e i video migliori.",
+  "h1": "Ventotto<br>in <span>rosso</span>nero.",
+  "lede": "Venticinque giocatori e tre allenatori che hanno costruito il club italiano più titolato d'Europa. Clicca su un ritratto per scoprire i suoi anni al Milan, i trofei e i video migliori.",
   "fAll": "Tutti i giocatori",
   "f80": "Anni '80–'90",
   "f00": "Anni 2000",
@@ -316,17 +316,6 @@ window.I18N.it={
    "honours": [["2", "Champions League (2003, 2007)"], ["1", "Scudetto (2004)"], ["1", "Coppa Italia (2003)"], ["1", "Mondiale per club (2007)"], ["2", "Supercoppa UEFA"]],
    "awards": ["Due Coppe dei Campioni da giocatore del Milan (1989, 1990)", "L'allenatore con più Champions League vinte"],
    "videos": ["Il Milan di Ancelotti", "La finale del 2007"]
-  },
-  "amorim": {
-   "name": "Rúben Amorim",
-   "role": "Allenatore",
-   "nat": "Portogallo",
-   "period": "2026–",
-   "bio": "Scelto nel giugno 2026 per guidare il nuovo capitolo rossonero, è noto per la difesa a tre.",
-   "facts": [["Dal", "Giugno 2026"], ["Prima", "Man United"], ["Modulo", "3-4-3"]],
-   "honours": [],
-   "awards": ["Campione di Portogallo con lo Sporting CP (2021, 2024)", "Ha chiuso un'attesa di 19 anni per il titolo dello Sporting"],
-   "videos": ["Amorim al Milan", "Tattica"]
   },
   "costacurta": {"name": "Alessandro “Billy” Costacurta", "role": "Difensore centrale", "nat": "Italia", "period": "1987–2007", "bio": "Billy leggeva il gioco al fianco di Baresi. A 41 anni segnò nella sua ultima partita con il Milan.", "facts": [["Anni", "1987–2007"], ["Presenze", "663"], ["Maglia", "5"]], "honours": [["7", "Scudetti"], ["5", "Coppa dei Campioni / Champions League"], ["1", "Coppa Italia"]], "awards": ["Presenze · 663"], "videos": ["Highlights della carriera", "Le migliori chiusure"]},
   "cafu": {"name": "Cafu", "role": "Terzino destro", "nat": "Brasile", "period": "2003–2008", "bio": "Il capitano del Brasile arrivò nel 2003. Con le sue sovrapposizioni sulla destra contribuì alla conquista della Champions del 2007.", "facts": [["Anni", "2003–2008"], ["Presenze", "166"], ["Maglia", "2"]], "honours": [["1", "Champions League (2007)"], ["1", "Scudetto (2004)"], ["1", "Mondiale per club (2007)"], ["2", "Supercoppa UEFA"]], "awards": ["Campione del mondo 2002"], "videos": ["Highlights della carriera", "Le migliori chiusure"]}

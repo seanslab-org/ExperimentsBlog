@@ -2,12 +2,12 @@ window.I18N=window.I18N||{};
 window.I18N.en={
  "ui": {
   "title": "Rossoneri Legends · seanslab",
-  "description": "29 AC Milan legends as original red-and-black portraits: their years at Milan, honours, awards and video highlights.",
-  "cta": "29 Legends ↓",
+  "description": "28 AC Milan legends as original red-and-black portraits: their years at Milan, honours, awards and video highlights.",
+  "cta": "28 Legends ↓",
   "anthem": "Official anthem",
   "eyebrow": "AC MILAN · 1899–TODAY",
-  "h1": "Twenty-nine<br>in <span>red</span> &amp; black.",
-  "lede": "Twenty-five players and four coaches who built Europe's most decorated Italian club. Click a portrait for his years at Milan, his honours and video highlights.",
+  "h1": "Twenty-eight<br>in <span>red</span> &amp; black.",
+  "lede": "Twenty-five players and three coaches who built Europe's most decorated Italian club. Click a portrait for his years at Milan, his honours and video highlights.",
   "fAll": "All players",
   "f80": "1980s–90s",
   "f00": "2000s",
@@ -1215,36 +1215,6 @@ window.I18N.en={
    "videos": [
     "Ancelotti's Milan",
     "2007 final"
-   ]
-  },
-  "amorim": {
-   "name": "Rúben Amorim",
-   "role": "Coach",
-   "nat": "Portugal",
-   "period": "2026–",
-   "bio": "Appointed in June 2026 to lead the next Rossoneri chapter, known for a three-at-the-back system.",
-   "facts": [
-    [
-     "Since",
-     "June 2026"
-    ],
-    [
-     "Before",
-     "Man United"
-    ],
-    [
-     "System",
-     "3-4-3"
-    ]
-   ],
-   "honours": [],
-   "awards": [
-    "Portuguese champion with Sporting CP (2021, 2024)",
-    "Ended Sporting's 19-year wait for the league title"
-   ],
-   "videos": [
-    "Amorim at Milan",
-    "Tactics"
    ]
   },
   "costacurta": {"name": "Alessandro “Billy” Costacurta", "role": "Centre-back", "nat": "Italy", "period": "1987–2007", "bio": "“Billy” read the game alongside Baresi and scored in his final Milan appearance at 41.", "facts": [["Years", "1987–2007"], ["Apps", "663"], ["Shirt", "5"]], "honours": [["7", "Serie A"], ["5", "European Cup / Champions League"], ["1", "Coppa Italia"]], "awards": ["Apps · 663"], "videos": ["Career highlights", "Best defending"]},

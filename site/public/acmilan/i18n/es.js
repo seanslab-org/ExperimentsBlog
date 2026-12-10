@@ -2,12 +2,12 @@ window.I18N=window.I18N||{};
 window.I18N.es={
  "ui": {
   "title": "Leyendas rossoneri · seanslab",
-  "description": "29 leyendas del AC Milan en retratos originales en rojo y negro: sus años en el Milan, títulos, premios y vídeos destacados.",
-  "cta": "29 leyendas ↓",
+  "description": "28 leyendas del AC Milan en retratos originales en rojo y negro: sus años en el Milan, títulos, premios y vídeos destacados.",
+  "cta": "28 leyendas ↓",
   "anthem": "Himno oficial",
   "eyebrow": "AC MILAN · 1899–HOY",
-  "h1": "Veintinueve<br>en <span>rojo</span> y negro.",
-  "lede": "Veinticinco jugadores y cuatro entrenadores que construyeron el club italiano más laureado de Europa. Haz clic en un retrato para ver sus años en el Milan, sus títulos y vídeos destacados.",
+  "h1": "Veintiocho<br>en <span>rojo</span> y negro.",
+  "lede": "Veinticinco jugadores y tres entrenadores que construyeron el club italiano más laureado de Europa. Haz clic en un retrato para ver sus años en el Milan, sus títulos y vídeos destacados.",
   "fAll": "Todos los jugadores",
   "f80": "Años 80–90",
   "f00": "Años 2000",
@@ -316,17 +316,6 @@ window.I18N.es={
    "honours": [["2", "Champions League (2003, 2007)"], ["1", "Serie A (2004)"], ["1", "Copa de Italia (2003)"], ["1", "Mundial de Clubes (2007)"], ["2", "Supercopa de Europa"]],
    "awards": ["Ganó dos Copas de Europa como jugador del Milan (1989, 1990)", "El entrenador con más Champions League"],
    "videos": ["El Milan de Ancelotti", "La final de 2007"]
-  },
-  "amorim": {
-   "name": "Rúben Amorim",
-   "role": "Entrenador",
-   "nat": "Portugal",
-   "period": "2026–",
-   "bio": "Nombrado en junio de 2026 para dirigir el próximo capítulo rossonero, es conocido por su sistema con tres centrales.",
-   "facts": [["Desde", "Junio 2026"], ["Antes", "Man United"], ["Sistema", "3-4-3"]],
-   "honours": [],
-   "awards": ["Campeón de Portugal con el Sporting CP (2021, 2024)", "Puso fin a 19 años de espera del Sporting por el título de liga"],
-   "videos": ["Amorim en el Milan", "Táctica"]
   },
   "costacurta": {"name": "Alessandro “Billy” Costacurta", "role": "Defensa central", "nat": "Italia", "period": "1987–2007", "bio": "«Billy» formó pareja con Baresi y marcó en su último partido con el Milan a los 41 años.", "facts": [["Años", "1987–2007"], ["Partidos", "663"], ["Dorsal", "5"]], "honours": [["7", "Serie A"], ["5", "Copa de Europa / Champions League"], ["1", "Copa de Italia"]], "awards": ["Partidos · 663"], "videos": ["Lo mejor de su carrera", "Sus mejores acciones defensivas"]},
   "cafu": {"name": "Cafu", "role": "Lateral derecho", "nat": "Brasil", "period": "2003–2008", "bio": "El capitán brasileño llegó en 2003, recorrió la banda derecha y ganó la Champions en 2007.", "facts": [["Años", "2003–2008"], ["Partidos", "166"], ["Dorsal", "2"]], "honours": [["1", "Champions League (2007)"], ["1", "Serie A (2004)"], ["1", "Mundial de Clubes (2007)"], ["2", "Supercopa de Europa"]], "awards": ["Campeón del mundo 2002"], "videos": ["Lo mejor de su carrera", "Sus mejores acciones defensivas"]}

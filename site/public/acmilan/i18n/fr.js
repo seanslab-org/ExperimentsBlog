@@ -2,12 +2,12 @@ window.I18N=window.I18N||{};
 window.I18N.fr={
  "ui": {
   "title": "Légendes rossoneri · seanslab",
-  "description": "29 légendes de l'AC Milan en portraits originaux rouge et noir : leurs années au Milan, leur palmarès, leurs distinctions et leurs vidéos.",
-  "cta": "29 légendes ↓",
+  "description": "28 légendes de l'AC Milan en portraits originaux rouge et noir : leurs années au Milan, leur palmarès, leurs distinctions et leurs vidéos.",
+  "cta": "28 légendes ↓",
   "anthem": "Hymne officiel",
   "eyebrow": "AC MILAN · 1899–AUJOURD'HUI",
-  "h1": "Vingt-neuf<br>en <span>rouge</span> et noir.",
-  "lede": "Vingt-cinq joueurs et quatre entraîneurs qui ont bâti le club italien le plus titré d'Europe. Cliquez sur un portrait pour découvrir ses années au Milan, son palmarès et ses vidéos.",
+  "h1": "Vingt-huit<br>en <span>rouge</span> et noir.",
+  "lede": "Vingt-cinq joueurs et trois entraîneurs qui ont bâti le club italien le plus titré d'Europe. Cliquez sur un portrait pour découvrir ses années au Milan, son palmarès et ses vidéos.",
   "fAll": "Tous les joueurs",
   "f80": "Années 1980–90",
   "f00": "Années 2000",
@@ -316,17 +316,6 @@ window.I18N.fr={
    "honours": [["2","Ligue des champions (2003, 2007)"],["1","Serie A (2004)"],["1","Coupe d'Italie (2003)"],["1","Coupe du monde des clubs (2007)"],["2","Supercoupe de l'UEFA"]],
    "awards": ["Deux Coupes d'Europe des clubs champions comme joueur du Milan (1989, 1990)","Entraîneur le plus titré de l'histoire de la Ligue des champions"],
    "videos": ["Le Milan d'Ancelotti","Finale 2007"]
-  },
-  "amorim": {
-   "name": "Rúben Amorim",
-   "role": "Entraîneur",
-   "nat": "Portugal",
-   "period": "2026–",
-   "bio": "Nommé en juin 2026 pour ouvrir le prochain chapitre rossonero, il est connu pour sa défense à trois.",
-   "facts": [["Depuis","Juin 2026"],["Avant","Man United"],["Système","3-4-3"]],
-   "honours": [],
-   "awards": ["Champion du Portugal avec le Sporting CP (2021, 2024)","A mis fin à 19 ans d'attente du Sporting pour le titre de champion"],
-   "videos": ["Amorim au Milan","Tactique"]
   },
   "costacurta": {"name": "Alessandro “Billy” Costacurta", "role": "Défenseur central", "nat": "Italie", "period": "1987–2007", "bio": "« Billy » formait la charnière avec Baresi. À 41 ans, il a marqué lors de son dernier match avec Milan.", "facts": [["Années", "1987–2007"], ["Matchs", "663"], ["Maillot", "5"]], "honours": [["7", "Serie A"], ["5", "Coupe d'Europe des clubs champions / Ligue des champions"], ["1", "Coupe d'Italie"]], "awards": ["Matchs · 663"], "videos": ["Temps forts de sa carrière", "Ses plus belles interventions"]},
   "cafu": {"name": "Cafu", "role": "Arrière droit", "nat": "Brésil", "period": "2003–2008", "bio": "Arrivé en 2003, le capitaine brésilien multipliait les montées à droite. Il a remporté la Ligue des champions en 2007.", "facts": [["Années", "2003–2008"], ["Matchs", "166"], ["Maillot", "2"]], "honours": [["1", "Ligue des champions (2007)"], ["1", "Serie A (2004)"], ["1", "Coupe du monde des clubs (2007)"], ["2", "Supercoupe de l'UEFA"]], "awards": ["Champion du monde 2002"], "videos": ["Temps forts de sa carrière", "Ses plus belles interventions"]}
